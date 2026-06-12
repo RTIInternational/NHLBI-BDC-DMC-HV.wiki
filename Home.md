@@ -1,3 +1,5 @@
 Welcome to the NHLBI-BDC-DMC-HV wiki!
 
-[BDC Current Clinical Research Dataset](https://github.com/RTIInternational/NHLBI-BDC-DMC-HV/wiki/BDC-Current-Clinical-Research-Dataset)
+[BDC Current Clinical Research Datasets](https://github.com/RTIInternational/NHLBI-BDC-DMC-HV/wiki/BDC-Current-Clinical-Research-Dataset)
+
+[Curie Mapping Validation Preferences](https://github.com/RTIInternational/NHLBI-BDC-DMC-HV/wiki/Curie-Mapping-Validation-Preferences)
