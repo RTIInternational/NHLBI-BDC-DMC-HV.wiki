@@ -6,7 +6,8 @@ Reference for validating mapped curie in the semantic validator. For each domain
 
 - **RTI International (bdchm)** — validate against the BioData Catalyst harmonized model's ontology-backed enums (CURIE-based).
 - **OMOP WebAPI** — resolve and validate concept IDs through the OHDSI OMOP WebAPI / Athena vocabulary service.
-- **EMBL-EBI OLS4 REST APIS** - Condition concept use the MONDO ontology
+- **EMBL-EBI OLS4 REST APIS** - Condition concept uses the MONDO ontology
+- **EMBL-EBI OLS4 REST APIS** - Phenotype concept uses the HPO ontology
 
 ## Preferences by domainRTI International (bdchm) — validate 
 
@@ -17,7 +18,7 @@ Reference for validating mapped curie in the semantic validator. For each domain
 | Device exposure | SNOMED | OMOP WebAPI |
 | Procedure / provenance / sex / visit / vital status | OMOP concept IDs | OMOP WebAPI |
 | Anatomic site | Uberon |  EMBL-EBI OLS4 REST API.  (bdchm) |
-| Phenotypic abnormality | HP | OLS4 REST API, (bdchm) |
+| Phenotypic abnormality | HPO | OLS4 REST API, (bdchm) |
 | Assay method / instrument | LOINC | NLM LOINC clinical tables API at https://clinicaltables.nlm.nih.gov/api/loinc_items/v3/search |
 | Cause of death | ICD-10CM | OMOP Concept ID(bdchm) |
 | Species / breed | NCBITaxon and Vertebrate Breed Ontology (VBO) | RTI International (bdchm) |
