@@ -1,4 +1,8 @@
 # Glossary for Semantic Review Curator App
+Curator app is a tool for reviewing and correcting which CURIE gets assigned to each variable in the YAML transform files — making sure
+  the right ontology concept is mapped to each clinical measurement or condition.
+
+
 ### CURIE 
 CURIE stands for Compact URI Expression. It was defined by the W3C (the web standards body) as a way to shorten long URIs into a readable prefix:value
   format. The general pattern is: PREFIX:LocalID
