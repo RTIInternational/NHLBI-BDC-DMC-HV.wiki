@@ -59,7 +59,7 @@ The rules below are implemented in `_SLOT_VOCAB_RULES` in `scripts/generate_sema
 |:---|:---|:---|
 | Same vocabulary, different concept | MONDO, HP, OBA, etc. | Evaluate as genuine improvement — check whether agent concept is more specific or accurate |
 | HP suggested for MONDO slot | MONDO | Both are valid — evaluate whether HP phenotype term is more appropriate than disease term for this variable |
-| LOINC suggested for OBA `observation_type` | OBA | LOINC for measurements, OBA as an additional semantic layer where appropriate, not OBA instead of LOINC. |
+| LOINC suggested for OBA `observation_type` | OBA | LOINC for measurements, OBA as an additional semantic layer where appropriate, not OBA instead of LOINC. LOINC identifies the observation that was performed. OBA may help describe the biological attribute, phenotype, or harmonized variable represented by that observation.|
 | OMOP suggested for MONDO `condition_concept` | MONDO | **Reject** — vocab/slot mismatch. Keep MONDO. OMOP belongs in CDM target, not bdchm slot. |
 | Agent matches existing CSV CURIE | any | No action needed — agent confirms current mapping |
 
