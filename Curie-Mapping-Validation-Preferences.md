@@ -59,7 +59,7 @@ The rules below are implemented in `_SLOT_VOCAB_RULES` in `scripts/generate_sema
 |:---|:---|:---|
 | Same vocabulary, different concept | MONDO, HP, OBA, etc. | Evaluate as genuine improvement — check whether agent concept is more specific or accurate |
 | HP suggested for MONDO slot | MONDO | Both are valid — evaluate whether HP phenotype term is more appropriate than disease term for this variable |
-| LOINC suggested for OBA `observation_type` | OBA | **Reject** — vocab/slot mismatch. Keep OBA. If the LOINC code is relevant, it belongs in `method_type`. |
+| LOINC suggested for OBA `observation_type` | OBA | LOINC for measurements, OBA as an additional semantic layer where appropriate, not OBA instead of LOINC. |
 | OMOP suggested for MONDO `condition_concept` | MONDO | **Reject** — vocab/slot mismatch. Keep MONDO. OMOP belongs in CDM target, not bdchm slot. |
 | Agent matches existing CSV CURIE | any | No action needed — agent confirms current mapping |
 
@@ -95,7 +95,11 @@ Curation fixes applied and recorded as of the dates below.
 
 These patterns systematically produce incorrect High-priority findings and are suppressed by `_SLOT_VOCAB_RULES`. They do not indicate errors in the existing CURIEs.
 
-1. **LOINC replacing OBA in `observation_type`** — agent returns lab-test codes (LOINC) for measurement variables; bdchm `observation_type` requires biological-attribute terms (OBA/OMOP). Suppressed count ranged from 21 (COPDGene) to 61 (ARIC) per study as of 2026-06-15.
+1. Continue mapping laboratory measurements to LOINC.
+Consider OBA mappings as supplemental metadata annotations for harmonized variables, traits, phenotypes, or biological attributes.
+Do not substitute OBA identifiers for LOINC codes in the measurement layer unless the BDC DMC has issued explicit guidance to do so.
+
+**LOINC replacing OBA in `observation_type`** — agent returns lab-test codes (LOINC) for measurement variables; bdchm `observation_type` requires biological-attribute terms (OBA/OMOP). Suppressed count ranged from 21 (COPDGene) to 61 (ARIC) per study as of 2026-06-15.
 
 2. **OMOP replacing MONDO in `condition_concept`** — agent returns OMOP CDM concept IDs for condition variables; bdchm `condition_concept` is typed to MONDO/HP only. Suppressed count ranged from 3 (CHS) to 15 (ARIC) per study as of 2026-06-15.
 
