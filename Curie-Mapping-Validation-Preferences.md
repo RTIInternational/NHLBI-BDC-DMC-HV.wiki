@@ -38,7 +38,7 @@ The rules below are implemented in `_SLOT_VOCAB_RULES` in `scripts/generate_sema
 
 | Slot | Valid vocabularies | Invalid (flagged as mismatch) | Schema reference |
 |:---|:---|:---|:---|
-| `observation_type` | OBA, OMOP | **LOINC** | `MeasurementObservationTypeEnum` — OBA/OMOP biological attributes only |
+| `observation_type` | OBA, OMOP | **OBA vs LOINC** | `MeasurementObservationTypeEnum` — OBA/OMOP biological attributes only |
 | `condition_concept` | MONDO, HP | **OMOP, SNOMED, LOINC** | `ConditionConceptEnum` — union of `MondoHumanDiseaseEnum` + `HpoPhenotypicAbnormalityEnum` |
 
 ### Why the distinction matters
