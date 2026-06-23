@@ -18,7 +18,7 @@ Reference for validating mapped terms in the semantic validator. For each domain
 | Procedure / provenance / sex / visit / vital status | OMOP concept IDs | OMOP WebAPI |
 | Anatomic site | Uberon |  EMBL-EBI OLS4 REST API.  (bdchm) |
 | Phenotypic abnormality | HP | OLS4 REST API, (bdchm) |
-| Lab Results/ Measurement | LOINC/ OMOP | OMOP Concept ID |
+| Lab Results/ Measurement | LOINC/ OMOP | OMOP WebAPI - OMOP Concept ID |
 | Assay method / instrument | LOINC | NLM LOINC clinical tables API at https://clinicaltables.nlm.nih.gov/api/loinc_items/v3/search |
 | Cause of death | ICD-10CM | OMOP Concept ID(bdchm) |
 | Species / breed | NCBITaxon and Vertebrate Breed Ontology (VBO) | RTI International (bdchm) |
