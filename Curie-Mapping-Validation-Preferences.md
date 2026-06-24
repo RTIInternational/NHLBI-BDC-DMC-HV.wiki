@@ -13,7 +13,7 @@ Reference for validating mapped terms in the semantic validator. For each domain
 | Domain (slot / enum) | Vocabulary behind the CURIE | Validation source |
 |---|---|---|
 | Condition (condition.condition_concept) | MONDO (and the broader `ConditionConcept` set) | EMBL-EBI OLS4 REST APIs - EMBL-EBI's open-source search engine for ontologies, used to annotate biomedical data with ontology terms (bdchm) |
-| Drug exposure | RxNorm | OMOP WebAPI |
+| Drug exposure | RxNorm and ATC | OMOP WebAPI |
 | Device exposure | SNOMED | OMOP WebAPI |
 | Procedure / provenance / sex / visit / vital status | OMOP concept IDs | OMOP WebAPI |
 | Anatomic site | Uberon |  EMBL-EBI OLS4 REST API.  (bdchm) |
